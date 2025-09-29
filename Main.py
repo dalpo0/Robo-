@@ -22,7 +22,7 @@ logging.basicConfig(
 logger = logging.getLogger(name)
 
 # Bot configuration
-BOT_TOKEN = "YOUR_BOT_TOKEN"  # Replace with your actual token
+BOT_TOKEN = "8355591919:AAHLhK3woYczeDUZGlxj4P2rG5OnL501T10"  # Replace with your actual token
 WARN_LIMIT = 3
 FLOOD_LIMIT = 5  # messages
 FLOOD_WINDOW = 10  # seconds
